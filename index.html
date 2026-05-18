@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Dataprima - Solusi Software House & Transformasi Digital</title>
+    <meta name="description"
+        content="Dataprima adalah software house dan software developer terpercaya. Kami menghadirkan CatalystERP, solusi ERP modern, serta jasa pembuatan website dan aplikasi mobile.">
+    <meta name="keywords"
+        content="Dataprima, CatalystERP, software house, sofware house, software developer, soffware developer, jasa pembuatan website, aplikasi mobile, ERP system Indonesia, IT consultant Jakarta">
+    <meta name="author" content="Dataprima">
+    <meta property="og:title" content="Dataprima - Solusi Software House & Transformasi Digital">
+    <meta property="og:description"
+        content="Bangun software bisnis Anda lebih cepat dan profesional bersama Dataprima. Solusi terpercaya untuk website, mobile apps, dan sistem ERP.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dataprima.id">
+    <meta property="og:image" content="https://dataprima.id/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dataprima - Solusi Software House & Transformasi Digital">
+    <meta name="twitter:description"
+        content="Bangun software bisnis Anda lebih cepat dan profesional bersama Dataprima.">
+    <link rel="canonical" href="https://dataprima.id">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="index.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#dae2fd",
+                        "surface-container": "#e5eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#ffede6",
+                        "primary-fixed": "#dbe1ff",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "surface": "#f8f9ff",
+                        "on-primary-container": "#eeefff",
+                        "on-primary-fixed": "#00174b",
+                        "on-surface": "#0b1c30",
+                        "surface-container-high": "#dce9ff",
+                        "tertiary-container": "#bc4800",
+                        "tertiary": "#943700",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-container": "#dae2fd",
+                        "on-surface-variant": "#434655",
+                        "inverse-primary": "#b4c5ff",
+                        "inverse-surface": "#213145",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container-low": "#eff4ff",
+                        "outline-variant": "#c3c6d7",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-secondary-container": "#5c647a",
+                        "on-secondary-fixed": "#131b2e",
+                        "secondary": "#565e74",
+                        "primary-container": "#2563eb",
+                        "primary": "#004ac6",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "on-tertiary-fixed": "#360f00",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#d3e4fe",
+                        "surface-dim": "#cbdbf5",
+                        "error": "#ba1a1a",
+                        "on-background": "#0b1c30",
+                        "surface-tint": "#0053db",
+                        "outline": "#737686",
+                        "background": "#f8f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "section-padding-desktop": "100px",
+                        "section-padding-mobile": "44px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Mulish"],
+                        "body-md": ["Mulish"],
+                        "headline-xl-mobile": ["Mulish"],
+                        "headline-xl": ["Mulish"],
+                        "body-lg": ["Mulish"],
+                        "headline-md": ["Mulish"],
+                        "headline-lg": ["Mulish"],
+                        "label-md": ["Mulish"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-xl": ["60px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+    <!-- TopNavBar -->
+    <nav
+        class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+        <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-4">
+            <div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-inverse-primary">
+                Dataprima
+            </div>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a class="font-body-md text-body-md text-primary dark:text-inverse-primary font-semibold border-b-2 border-primary hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#beranda">Beranda</a>
+                <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#tentang">Tentang</a>
+                <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#layanan">Layanan</a>
+                <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#portofolio">Portofolio</a>
+                <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#klien">Klien</a>
+                <a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200"
+                    href="#kontak">Kontak</a>
+            </div>
+            <div class="hidden md:block">
+                <a class="bg-primary-container text-on-primary font-label-md text-label-md py-3 px-6 rounded-lg hover:opacity-80 transition-all duration-200 shadow-[0_4px_20px_rgba(37,99,235,0.2)]"
+                    href="#kontak">Konsultasi Gratis</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-primary">
+                <span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section
+        class="min-h-[calc(100vh-60px)] mt-10 flex items-center px-gutter relative overflow-hidden bg-surface-container-lowest"
+        id="beranda">
+        <!-- Abstract Decoration -->
+        <div
+            class="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-br from-primary-fixed to-surface-container rounded-full blur-3xl opacity-30 -translate-y-1/2 translate-x-1/3">
+        </div>
+        <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-8">
+                <h1
+                    class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface">
+                    Bangun Software Bisnis Anda Lebih <span class="text-primary">Cepat &amp; Profesional</span>
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Kami membantu bisnis berkembang melalui website, aplikasi mobile, ERP, dan sistem custom yang
+                    scalable dan modern. Solusi terpercaya untuk transformasi digital.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a class="bg-primary-container text-on-primary font-label-md text-label-md py-4 px-8 rounded-lg hover:opacity-80 transition-all duration-200 text-center shadow-[0_12px_32px_rgba(37,99,235,0.2)]"
+                        href="#kontak">Konsultasi Gratis</a>
+                    <a class="border border-outline-variant text-primary font-label-md text-label-md py-4 px-8 rounded-lg hover:bg-surface-container transition-all duration-200 text-center"
+                        href="#portofolio">Lihat Portfolio</a>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-outline-variant/30">
+                    <div>
+                        <div class="font-headline-sm text-headline-sm text-primary">100+</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Project Selesai</div>
+                    </div>
+                    <div>
+                        <div class="font-headline-sm text-headline-sm text-primary">24/7</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Support</div>
+                    </div>
+                    <div>
+                        <div class="font-headline-sm text-headline-sm text-primary">Tim</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Professional</div>
+                    </div>
+                    <div>
+                        <div class="font-headline-sm text-headline-sm text-primary">Fast</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant">Delivery</div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="relative h-[400px] md:h-[500px] w-full rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(15,23,42,0.10)] border border-outline-variant/20">
+                <img alt="Modern software development dashboard" class="absolute inset-0 w-full h-full object-cover"
+                    data-alt="A highly detailed view of a modern software development environment. A sleek, high-end monitor displays complex code and analytics dashboards with a dark mode interface. The setting is a minimalist, corporate tech office with soft, diffused white lighting. The overall mood is professional, advanced, and reliable, utilizing a crisp blue and stark white color palette to evoke digital trust and engineering excellence."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFJNTVoHqc8ZKDs1N_dgvNdD__7XeEVFNGReRUSq63uP5o6UtWwEOV91E0j9XJLmrmRwiSnB147eG912YNUu_S0AHE2uLf7qtXosSNpDj4sMFtKqUTXfTCh-ltZ-GmUZioONuHhAcmJRbzoCSlYw2iHPoyLOQCAuGA-GnGeJM-Bl1MAxv6lCsLvGhQtVIBBFrfN6aPstDiF0bEAMpV6y1pCamoT78-j_UazN_t3L3--CsjGXc57d3nwhvKyyvt2b4Bcaz8st4bYo4" />
+            </div>
+        </div>
+    </section>
+    <!-- Trusted By Section -->
+    <section class="py-12 bg-surface border-y border-outline-variant/20">
+        <div class="max-w-container-max mx-auto px-gutter text-center">
+            <p class="font-label-md text-label-md text-on-surface-variant mb-6 uppercase tracking-wider">Dipercaya oleh
+                Perusahaan Terkemuka</p>
+            <div
+                class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-300">
+                <!-- Logos would go here, using text placeholders for now -->
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">TechCorp</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">GlobalNet</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">DataSys</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">InnoSoft</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">CloudBase</span>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container-lowest"
+        id="tentang">
+        <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="relative h-[400px] md:h-[500px] w-full rounded-2xl overflow-hidden shadow-lg">
+                <div class="absolute inset-0 bg-primary/10"></div>
+                <img alt="Team working together" class="absolute inset-0 w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuTWxTI_wPSY1kBfrq_il8MX40CsKh2Atb5GO4IZd9x9iI-PcOIohUQcRRi4qVX4msyqcLiS7lOrAWPIpLM0cYOyNmSpFWv5a43RQsF9hCDklBiy-gKC6U3IHCdYuAUhiZzGcJ32q_GPuILjcnr-VVbFIdj5dzE8AxHAG6M9js25pbEa7dyHdC60QShNtAsqIvJz26HfWebEHVmw6VZVerPPFeFm-jIMzRJcX2zD8ZxCP4D1J_Q9hkot8hjLBboYy0vrgTbWFjptk" />
+            </div>
+            <div class="space-y-6">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Tentang Kami</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Dataprima didirikan dengan visi untuk mempercepat transformasi digital bisnis di Indonesia. Kami
+                    bukan sekadar vendor, melainkan partner teknologi yang berkomitmen pada kesuksesan jangka panjang
+                    klien kami.
+                </p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Dengan tim engineer berpengalaman dan pendekatan yang berpusat pada pengguna, kami membangun solusi
+                    perangkat lunak yang tidak hanya berfungsi dengan baik, tetapi juga memberikan dampak nyata bagi
+                    pertumbuhan bisnis.
+                </p>
+                <div class="pt-4">
+                    <a class="font-label-md text-label-md text-primary hover:underline flex items-center gap-2"
+                        href="#layanan">
+                        Pelajari lebih lanjut tentang layanan kami <span
+                            class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container"
+        id="layanan">
+        <div class="max-w-container-max mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Layanan Kami</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Solusi komprehensif untuk memenuhi
+                    kebutuhan teknologi bisnis Anda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">language</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">Web Development</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Pembuatan website responsif, landing
+                        page, dan sistem web kompleks dengan performa tinggi.</p>
+                </div>
+                <!-- Service 2 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">smartphone</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">Mobile App Development</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Pengembangan aplikasi iOS dan Android
+                        native atau cross-platform yang user-friendly.</p>
+                </div>
+                <!-- Service 3 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">api</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">Custom Software</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Pembuatan sistem ERP kustom seperti
+                        CatalystERP, CRM, dan solusi perangkat lunak kustom yang disesuaikan dengan proses bisnis Anda
+                        sebagai software house terkemuka.</p>
+                </div>
+                <!-- Service 4 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">design_services</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">UI/UX Design</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Desain antarmuka pengguna yang intuitif
+                        dan pengalaman pengguna yang menarik untuk meningkatkan konversi.</p>
+                </div>
+                <!-- Service 5 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">cloud</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">Cloud Solutions</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Migrasi ke cloud, manajemen
+                        infrastruktur, dan solusi skalabel menggunakan AWS, Google Cloud, atau Azure.</p>
+                </div>
+                <!-- Service 6 -->
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 border border-outline-variant/20">
+                    <div
+                        class="w-12 h-12 bg-primary-container text-on-primary rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined">support_agent</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">Maintenance &amp; Support</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Dukungan teknis berkelanjutan,
+                        pembaruan keamanan, dan optimalisasi performa sistem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Why Choose Us Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container-lowest">
+        <div class="max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 space-y-6">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface">Mengapa Memilih Kami?</h2>
+                    <div class="space-y-4 pt-4">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                                <span class="material-symbols-outlined text-primary text-sm">check</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">Kualitas Terjamin
+                                </h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Kode yang bersih, aman, dan
+                                    mudah dipelihara mengikuti best practices industri.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                                <span class="material-symbols-outlined text-primary text-sm">check</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">Pengiriman Tepat
+                                    Waktu</h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Manajemen proyek agile
+                                    memastikan setiap milestone tercapai sesuai jadwal.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                                <span class="material-symbols-outlined text-primary text-sm">check</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">Transparansi</h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Komunikasi terbuka dengan
+                                    laporan progres reguler dan akses langsung ke tim pengembangan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="order-1 md:order-2 relative h-[400px] w-full rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(15,23,42,0.10)] border border-outline-variant/20">
+                    <img alt="Team meeting" class="absolute inset-0 w-full h-full object-cover"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeRPnkH46fvzMpcbRFbDmWLKK_GbXJKhpAdbnPZDK5d6QEnupPETkr_EXUh9xI1yBHwxHJ9vPZHnvKIU9A_5rvn_fFKSKliYFHmDCWZTdx4H9oBqHJrKDGnIwceJ5w4foZqhBDIqHcrlI7IrUHOx_cYVhniPn5nED_6zQawSVXcoF0sI-xltNkZLx9nO6aA7-rH32_Ktu5gJaC7xEnIH82PWZitu-MzrDcwgaaGfgVk9yu0FNLKf1T1d02jZsK78y409VJt2D0Xys" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="py-10 md:py-10 px-gutter bg-surface-container" id="portofolio">
+        <div class="max-w-container-max mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Portofolio</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Beberapa karya terbaik kami yang telah
+                    membantu bisnis klien berkembang.</p>
+            </div>
+            <div class="bento-grid">
+                <!-- Portfolio 1 (Large) -->
+                <div
+                    class="bento-item-large group relative rounded-2xl overflow-hidden aspect-[2/1] bg-surface-container-lowest">
+                    <img alt="E-commerce Platform"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmIJEqLus_aiZUJrFBUrpYZ_-COl6WhIQes9aKBO-WA2MMNziCnmW8NCkfTRbFRWBzj8zXHpyBkhTQ2SYqYEMyJ7-9cT2PyI3dgIuy3PQ1Gx_6_xw-1vnx7xHlK9wK6XNXlGpB1iDyGR5vWT5HZjYrdWCr3iRWzBnOWyUNcti2OItqxyabWIlhjsEfQan0Oo-FGSxmMlJiHcPKIw3atTvcS1HOLCvGvRFu9m7BwOhIbnIYye6lAVYH0OPuVXOgwAOTGv9F1pVDHDU" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8">
+                        <h3 class="font-headline-md text-headline-md text-white mb-2">Sistem E-Commerce B2B</h3>
+                        <p class="font-body-md text-body-md text-gray-200">Platform perdagangan skala besar dengan
+                            integrasi ERP.</p>
+                    </div>
+                </div>
+                <!-- Portfolio 2 -->
+                <div class="group relative rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest">
+                    <img alt="Data Analytics Dashboard"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrJxJgu5crNg-tPAc7SUEUwmr-eLxoehpUXxOhozu52y_kyiGiJOIqxZrN4gA-xg69mvjuBn_ztx1dzlp4tE_VU-q8qakzXeYBkJCLxquNKXIBOW4fUUqrIOdfLA3TO56khAbwHMt3yomIhUbJ9mPgma8q4rOemo7RJWHXk7bJS6l83GQAZd8xp70YDEIHgZJvGHX74jnFrSPpNTg40z1zNXfN79IVXM5x9WHIwda9iUvUAiOW1_J6CWCMgiq970aTAgat4eEF9qE" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-white mb-1">Analytics Dashboard</h3>
+                        <p class="font-body-md text-body-md text-gray-200">Sistem monitoring real-time.</p>
+                    </div>
+                </div>
+                <!-- Portfolio 3 -->
+                <div class="group relative rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest">
+                    <img alt="Mobile Banking App"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGEq-C5tGG3ZNDNTrS-sbqYDV8ebwn42RO2AI_YdM0LLKllrIs3Gwb2VCnDpR9IBJJcfVyYGpKW2HRZU8BYxovEWtL9fn4pWsIuQHLfoGyQkXzb8znAHaaB6xNW4dola1iHoyQJBY67pq9CNb4r2v2l-DrFDGYoEsFSOHh0WWshlzfbM6Q9_ln2iII9QUCUsav_YYOLk_9T17_qlXFIjgg-cCI8gNgp2eB21Bb8C7hXVc6YWcT10eBjuKqKQdZYM2BHST7qpqhG4A" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-white mb-1">Fintech Mobile App</h3>
+                        <p class="font-body-md text-body-md text-gray-200">Aplikasi keuangan aman dan responsif.</p>
+                    </div>
+                </div>
+                <!-- Portfolio 4 (System POS) -->
+                <div class="group relative rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest">
+                    <img alt="System POS"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        src="images/pos_system.png" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-white mb-1">System POS</h3>
+                        <p class="font-body-md text-body-md text-gray-200">Aplikasi Point of Sale retail modern dengan
+                            manajemen inventaris cloud terintegrasi.</p>
+                    </div>
+                </div>
+                <!-- Portfolio 5 (KAWASAN) -->
+                <div class="group relative rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest">
+                    <img alt="KAWASAN"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        src="images/kawasan_system.png" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="font-headline-sm text-headline-sm text-white mb-1">KAWASAN</h3>
+                        <p class="font-body-md text-body-md text-gray-200">Sistem informasi manajemen kawasan industri
+                            dan properti pintar terpadu.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a class="inline-block border border-primary/30 text-primary font-label-md text-label-md py-3 px-8 rounded-lg hover:bg-primary-container/10 transition-all duration-200"
+                    href="#">Lihat Semua Portofolio</a>
+            </div>
+        </div>
+    </section>
+    <!-- Development Process Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container-lowest">
+        <div class="max-w-container-max mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Proses Kami</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Metodologi pengembangan terstruktur untuk
+                    hasil yang optimal.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center space-y-4">
+                    <div
+                        class="w-16 h-16 rounded-full bg-primary text-on-primary font-headline-md flex items-center justify-center mx-auto shadow-lg shadow-primary/20">
+                        1</div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface">Discovery</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Analisis kebutuhan bisnis, perancangan
+                        arsitektur, dan pembuatan prototype awal.</p>
+                </div>
+                <div class="text-center space-y-4">
+                    <div
+                        class="w-16 h-16 rounded-full bg-primary text-on-primary font-headline-md flex items-center justify-center mx-auto shadow-lg shadow-primary/20">
+                        2</div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface">Design</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Pembuatan UI/UX yang intuitif dengan
+                        fokus pada pengalaman pengguna.</p>
+                </div>
+                <div class="text-center space-y-4">
+                    <div
+                        class="w-16 h-16 rounded-full bg-primary text-on-primary font-headline-md flex items-center justify-center mx-auto shadow-lg shadow-primary/20">
+                        3</div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface">Development</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Penulisan kode yang bersih dan
+                        implementasi fitur secara iteratif (Agile).</p>
+                </div>
+                <div class="text-center space-y-4">
+                    <div
+                        class="w-16 h-16 rounded-full bg-primary text-on-primary font-headline-md flex items-center justify-center mx-auto shadow-lg shadow-primary/20">
+                        4</div>
+                    <h3 class="font-headline-sm text-headline-sm text-on-surface">Deploy &amp; Support</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Peluncuran sistem, pengujian akhir, dan
+                        dukungan pemeliharaan jangka panjang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section
+        class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface border-y border-outline-variant/20">
+        <div class="max-w-container-max mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Apa Kata Klien Kami</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 relative">
+                    <span
+                        class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Dataprima sangat membantu
+                        dalam mendigitalisasi bisnis ritel kami. Sistem ERP yang mereka bangun sangat efisien dan mudah
+                        digunakan."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary font-bold">
+                            B</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Budi Santoso</h4>
+                            <p class="font-body-md text-body-md text-sm text-on-surface-variant">CEO, Retail Maju</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 relative">
+                    <span
+                        class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Aplikasi mobile kami
+                        selesai tepat waktu dan hasilnya melebihi ekspektasi. Tim mereka sangat responsif."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary font-bold">
+                            A</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Andi Wijaya</h4>
+                            <p class="font-body-md text-body-md text-sm text-on-surface-variant">Founder, Startup X</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-surface-container-lowest p-8 rounded-2xl shadow-sm border border-outline-variant/20 relative">
+                    <span
+                        class="material-symbols-outlined absolute top-6 right-6 text-4xl text-primary/20">format_quote</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Desain UI/UX yang dibuat
+                        Dataprima sangat modern dan konversi penjualan kami meningkat 30% setelah website baru
+                        diluncurkan."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary font-bold">
+                            R</div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Rina Kumala</h4>
+                            <p class="font-body-md text-body-md text-sm text-on-surface-variant">Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Client Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container-lowest"
+        id="klien">
+        <div class="max-w-container-max mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Klien Kami</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">Kami telah dipercaya oleh berbagai
+                    perusahaan dari UMKM hingga Korporasi untuk solusi teknologi mereka.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+                <!-- Client 1 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">corporate_fare</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">PT. Maju Bersama</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Retail & Distribusi</p>
+                </div>
+                <!-- Client 2 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">health_and_safety</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">HealthHub ID</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Healthcare Tech</p>
+                </div>
+                <!-- Client 3 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">account_balance</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">Bank Artha</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Banking & Finance</p>
+                </div>
+                <!-- Client 4 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">school</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">EduSmart</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Education Platform</p>
+                </div>
+                <!-- Client 5 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">factory</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">IndoManufacture</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Manufacturing</p>
+                </div>
+                <!-- Client 6 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">shopping_cart</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">PasarKita</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">E-Commerce</p>
+                </div>
+                <!-- Client 7 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">Logistik Kilat</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">Logistics & Supply Chain
+                    </p>
+                </div>
+                <!-- Client 8 -->
+                <div
+                    class="group flex flex-col items-center p-8 bg-surface rounded-2xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div
+                        class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container/20 transition-colors">
+                        <span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+                    </div>
+                    <h4 class="font-headline-sm text-headline-sm text-center mb-2">Foodie Group</h4>
+                    <p class="font-label-md text-label-md text-on-surface-variant text-center">F&B Industry</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">FAQ</h2>
+            </div>
+            <div class="space-y-4">
+                <details
+                    class="group bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/20 open:shadow-md transition-all duration-200">
+                    <summary
+                        class="flex justify-between items-center font-headline-sm text-on-surface cursor-pointer list-none">
+                        Berapa lama waktu pembuatan website/aplikasi?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-200 group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="font-body-md text-on-surface-variant mt-4 pt-4 border-t border-outline-variant/20">
+                        Tergantung kompleksitas. Website company profile biasanya 2-3 minggu. Aplikasi kompleks bisa
+                        memakan waktu 2-6 bulan.</p>
+                </details>
+                <details
+                    class="group bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/20 open:shadow-md transition-all duration-200">
+                    <summary
+                        class="flex justify-between items-center font-headline-sm text-on-surface cursor-pointer list-none">
+                        Apakah ada biaya maintenance setelah project selesai?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-200 group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="font-body-md text-on-surface-variant mt-4 pt-4 border-t border-outline-variant/20">Ya,
+                        kami menawarkan paket maintenance tahunan yang mencakup hosting, domain, backup, dan perbaikan
+                        bug ringan. Namun, bulan-bulan pertama setelah rilis biasanya kami berikan garansi gratis.</p>
+                </details>
+                <details
+                    class="group bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/20 open:shadow-md transition-all duration-200">
+                    <summary
+                        class="flex justify-between items-center font-headline-sm text-on-surface cursor-pointer list-none">
+                        Teknologi apa yang Dataprima gunakan?
+                        <span
+                            class="material-symbols-outlined transition-transform duration-200 group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="font-body-md text-on-surface-variant mt-4 pt-4 border-t border-outline-variant/20">Kami
+                        menggunakan stack modern seperti React, Vue.js, Node.js, Laravel, Python, Flutter, dan layanan
+                        cloud seperti AWS/GCP.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Form Section -->
+    <section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-container-lowest"
+        id="kontak">
+        <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Mari Diskusi</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant">Ceritakan kebutuhan proyek Anda, dan
+                        tim kami akan segera menghubungi Anda dengan solusi terbaik.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Email</h4>
+                            <p class="font-body-md text-on-surface-variant">hello@technexus.id</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+                            <span class="material-symbols-outlined">phone</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Telepon / WhatsApp</h4>
+                            <p class="font-body-md text-on-surface-variant">+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div>
+                            <h4 class="font-label-md text-label-md font-bold text-on-surface">Kantor</h4>
+                            <p class="font-body-md text-on-surface-variant">Gedung Tech LT. 5<br />Jl. Sudirman No. 123,
+                                Jakarta Selatan<br />Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-surface p-8 rounded-2xl shadow-lg border border-outline-variant/20">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block font-label-md text-on-surface mb-2" for="name">Nama Lengkap</label>
+                            <input
+                                class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                                id="name" placeholder="Masukkan nama Anda" type="text" />
+                        </div>
+                        <div>
+                            <label class="block font-label-md text-on-surface mb-2" for="company">Perusahaan
+                                (Opsional)</label>
+                            <input
+                                class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                                id="company" placeholder="Nama perusahaan" type="text" />
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block font-label-md text-on-surface mb-2" for="email">Email</label>
+                            <input
+                                class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                                id="email" placeholder="email@contoh.com" type="email" />
+                        </div>
+                        <div>
+                            <label class="block font-label-md text-on-surface mb-2" for="phone">No. Telepon</label>
+                            <input
+                                class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                                id="phone" placeholder="0812xxxxxx" type="tel" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block font-label-md text-on-surface mb-2" for="service">Layanan yang
+                            Dibutuhkan</label>
+                        <select
+                            class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                            id="service">
+                            <option>Pilih Layanan</option>
+                            <option>Web Development</option>
+                            <option>Mobile App Development</option>
+                            <option>Custom Software (ERP/CRM)</option>
+                            <option>UI/UX Design</option>
+                            <option>Lainnya</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-label-md text-on-surface mb-2" for="message">Pesan / Detail
+                            Proyek</label>
+                        <textarea
+                            class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-3 text-on-surface focus:border-primary focus:ring-primary"
+                            id="message" placeholder="Ceritakan singkat tentang proyek Anda..." rows="4"></textarea>
+                    </div>
+                    <button
+                        class="w-full bg-primary-container text-on-primary font-label-md py-4 rounded-lg hover:opacity-90 transition-opacity shadow-md"
+                        type="button">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer
+        class="bg-surface-container-lowest dark:bg-inverse-surface w-full py-section-padding-mobile md:py-10 border-t border-outline-variant/20">
+        <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="space-y-4">
+                <div class="font-headline-sm text-headline-sm font-bold text-on-surface dark:text-inverse-on-surface">
+                    Dataprima</div>
+                <p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">
+                    Software house terpercaya untuk solusi digital modern dan scalable.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a class="text-primary dark:text-inverse-primary hover:opacity-80 transition-all" href="#"><span
+                            class="material-symbols-outlined" data-icon="mail">mail</span></a>
+                    <a class="text-primary dark:text-inverse-primary hover:opacity-80 transition-all" href="#"><span
+                            class="material-symbols-outlined" data-icon="chat">chat</span></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary dark:text-inverse-primary font-bold mb-4">Perusahaan
+                </h4>
+                <ul class="space-y-3">
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#tentang">Tentang Kami</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#layanan">Layanan</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#portofolio">Portofolio</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#harga">Harga</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary dark:text-inverse-primary font-bold mb-4">Informasi
+                </h4>
+                <ul class="space-y-3">
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#">Kebijakan Privasi</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#">Syarat &amp; Ketentuan</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#">Blog</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+                            href="#">Karir</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary dark:text-inverse-primary font-bold mb-4">Kontak
+                </h4>
+                <ul class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm"
+                            data-icon="mail">mail</span> hello@dataprima.id</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm"
+                            data-icon="phone">phone</span> +62 812 3456 7890</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm"
+                            data-icon="location_on">location_on</span> Jakarta, Indonesia</li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="max-w-container-max mx-auto px-gutter mt-12 pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center">
+            <p
+                class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant text-center md:text-left">
+                © 2026 Dataprima. Seluruh hak cipta dilindungi undang-undang.
+            </p>
+        </div>
+    </footer>
+    <!-- Floating WhatsApp Button -->
+    <a class="fixed bottom-8 right-8 z-50 w-16 h-16 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:scale-110 transition-transform duration-300"
+        href="#">
+        <span class="material-symbols-outlined text-3xl">chat</span>
+    </a>
+</body>
+
+</html>
