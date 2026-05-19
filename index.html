@@ -883,11 +883,68 @@
             </p>
         </div>
     </footer>
+
+    <!-- Floating Actions Container -->
     <!-- Floating WhatsApp Button -->
-    <a class="fixed bottom-8 right-8 z-50 w-16 h-16 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:scale-110 transition-transform duration-300"
-        href="#" aria-label="Hubungi kami melalui WhatsApp">
+    <a class="fixed bottom-8 right-28 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-[0_8px_30px_rgba(37,211,102,0.3)] hover:scale-110 transition-all duration-300"
+        href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="Hubungi kami melalui WhatsApp">
         <span class="material-symbols-outlined text-3xl">chat</span>
     </a>
+
+    <!-- Floating AI Chat Button -->
+    <button id="ai-chat-toggle" class="fixed bottom-8 right-8 z-50 w-16 h-16 bg-gradient-to-tr from-primary to-primary-container text-on-primary rounded-full flex items-center justify-center shadow-[0_8px_30px_rgba(0,74,198,0.3)] hover:scale-110 transition-all duration-300 cursor-pointer focus:outline-none" aria-label="Buka AI Chatbot">
+        <span class="material-symbols-outlined text-3xl">smart_toy</span>
+    </button>
+
+    <!-- AI Chat Window -->
+    <div id="ai-chat-window" class="fixed bottom-28 right-8 z-50 w-[380px] max-w-[calc(100vw-32px)] h-[500px] max-h-[calc(100vh-140px)] bg-white/95 dark:bg-[#0b1c30]/95 backdrop-blur-md rounded-2xl shadow-2xl border border-outline-variant/30 flex flex-col overflow-hidden ai-chat-window">
+        <!-- Chat Header -->
+        <div class="bg-gradient-to-r from-primary to-primary-container px-4 py-3 flex items-center justify-between text-white">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center border border-white/10 shrink-0">
+                    <span class="material-symbols-outlined text-2xl text-white">smart_toy</span>
+                </div>
+                <div>
+                    <h4 class="font-label-md text-label-md font-bold leading-tight">Prima - AI Assistant</h4>
+                    <span class="text-[11px] opacity-80 flex items-center gap-1">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#25D366] inline-block animate-pulse"></span>
+                        Online • Siap membantu 24/7
+                    </span>
+                </div>
+            </div>
+            <button id="ai-chat-close" class="text-white hover:opacity-80 transition-opacity focus:outline-none" aria-label="Tutup AI Chatbot">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+        </div>
+
+        <!-- Chat Body (Messages) -->
+        <div id="ai-chat-messages" class="flex-1 overflow-y-auto p-4 space-y-4 custom-scrollbar bg-surface/30">
+            <!-- AI Welcome Message -->
+            <div class="flex gap-2.5 items-start">
+                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5 border border-primary/20">
+                    <span class="material-symbols-outlined text-sm text-primary">smart_toy</span>
+                </div>
+                <div class="max-w-[75%] rounded-2xl rounded-tl-none bg-surface-container p-3 text-body-md text-on-surface shadow-sm border border-outline-variant/10">
+                    <p class="leading-relaxed">Halo! Saya <strong>Prima</strong>, AI Asisten dari Dataprima. Ada yang bisa saya bantu tentang layanan custom software, website, mobile apps, atau sistem <strong>CatalystERP</strong> kami?</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Suggestions Chips -->
+        <div id="ai-chat-suggestions" class="flex flex-wrap gap-2 px-4 pb-3 pt-2 border-t border-outline-variant/10 bg-surface/50">
+            <button class="suggestion-chip text-xs bg-primary/10 hover:bg-primary/20 text-primary px-3 py-1.5 rounded-full transition-all duration-200 focus:outline-none">Apa itu CatalystERP?</button>
+            <button class="suggestion-chip text-xs bg-primary/10 hover:bg-primary/20 text-primary px-3 py-1.5 rounded-full transition-all duration-200 focus:outline-none">Jasa Pembuatan Web</button>
+            <button class="suggestion-chip text-xs bg-primary/10 hover:bg-primary/20 text-primary px-3 py-1.5 rounded-full transition-all duration-200 focus:outline-none">Cara Hubungi Tim</button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form id="ai-chat-form" class="p-3 bg-surface-container-low border-t border-outline-variant/30 flex items-center gap-2">
+            <input id="ai-chat-input" type="text" placeholder="Tulis pertanyaan Anda..." autocomplete="off" class="flex-1 rounded-xl border border-outline-variant/50 bg-surface-container-lowest px-4 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-primary focus:outline-none" />
+            <button type="submit" class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center hover:opacity-90 transition-opacity focus:outline-none shadow-sm shadow-primary/20" aria-label="Kirim Pesan">
+                <span class="material-symbols-outlined text-xl">send</span>
+            </button>
+        </form>
+    </div>
 </body>
 
 </html>
